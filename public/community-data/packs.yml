@@ -851,3 +851,19 @@ SP84:
   ea_stub: the-sims-4-clueless-capsule-kit
   steam_stub: 4766050
   retail_usd: 3.99
+SP85:
+  english_name: Walk-In Closet
+  type: Stuff
+  sub_type: Kit
+  kit_type: BuildBuy
+  ea_stub: the-sims-4-walk-in-closet-kit-sp85
+  steam_stub: 4938740
+  retail_usd: 4.99
+SP86:
+  english_name: Writer's Room
+  type: Stuff
+  sub_type: Kit
+  kit_type: BuildBuy
+  ea_stub: the-sims-4-writers-room-kit-sp86
+  steam_stub: 4938750
+  retail_usd: 4.99
